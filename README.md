@@ -27,7 +27,7 @@ VALUES (1, 'user1', 'Sharma', '2026-12-01');
 ```
 docker hub :
 
-philippaul/azure-sql-email-app
+
 
 container instance
 
